@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Long Road to Mercy — ISBN Readout Prototype</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f3f4f5; color: #151515; font-family: Arial, Helvetica, sans-serif; line-height: 1.45; }
+  header { background: #fff; border-bottom: 2px solid #222; padding: 24px 32px; }
+  .brand { margin: 0 0 12px; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #1d4535; }
+  h1 { margin: 0; font-size: 30px; line-height: 1.2; }
+  .author { margin: 5px 0 16px; font-size: 19px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 0; font-size: 15px; }
+  .meta div { display: flex; gap: 7px; }
+  .meta dt { font-weight: 700; }
+  .meta dd { margin: 0; }
+  main { padding: 24px 32px; }
+  .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .card { background: #fff; border: 1px solid #b9bdc1; border-top: 5px solid #1d4535; border-radius: 4px; padding: 22px; display: flex; flex-direction: column; min-height: 390px; min-width: 0; }
+  h2 { margin: 0 0 22px; padding-bottom: 12px; border-bottom: 1px solid #ddd; font-size: 21px; }
+  .big { margin: 0; font-size: 44px; line-height: 1.15; font-weight: 700; }
+  .big small { font-size: 20px; font-weight: 400; }
+  .unavailable { font-size: 27px; }
+  .sub { margin: 7px 0 20px; color: #333; font-size: 15px; }
+  dl.details { margin: 0; }
+  dl.details div { display: flex; justify-content: space-between; gap: 10px; padding: 10px 0; border-bottom: 1px solid #e5e5e5; }
+  dl.details dt { color: #333; }
+  dl.details dd { margin: 0; font-weight: 700; text-align: right; }
+  h3 { font-size: 15px; margin: 20px 0 10px; }
+  .genres { display: flex; flex-wrap: wrap; gap: 7px; padding: 0; margin: 0; list-style: none; }
+  .genres li { border: 1px solid #aab0ae; background: #f4f6f5; border-radius: 3px; padding: 4px 8px; font-size: 14px; }
+  .source { margin-top: auto; padding-top: 26px; }
+  a { color: #0645ad; text-underline-offset: 3px; font-weight: 700; }
+  footer { padding: 0 32px 28px; font-size: 14px; color: #333; }
+  @media (max-width: 1000px) {
+    .cards { grid-template-columns: 1fr; }
+    .card { min-height: 0; }
+    header, main { padding: 20px 16px; }
+    footer { padding: 0 16px 24px; }
+    h1 { font-size: 25px; }
+    .meta { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <p class="brand">Impression Books · ISBN Readout Prototype</p>
+  <h1>Long Road to Mercy: Atlee Pine #1</h1>
+  <p class="author">David Baldacci · Hardcover</p>
+  <dl class="meta">
+    <div><dt>ISBN-13</dt><dd>9781538761571</dd></div>
+    <div><dt>ISBN-10</dt><dd>1538761572</dd></div>
+    <div><dt>Inventory source</dt><dd>Clover inventory export (inventory-export-v2, April 2026), SKU field</dd></div>
+    <div><dt>Fetched</dt><dd><time datetime="2026-12-28T19:46:00-06:00">Dec 28, 2026, 7:46 PM CT</time></dd></div>
+  </dl>
+</header>
+<main>
+  <section class="cards" aria-label="ISBN lookup results">
+    <article class="card">
+      <h2>eBay Sold Comps</h2>
+      <p class="big unavailable">Unavailable</p>
+      <p class="sub">eBay returned HTTP 403 (Akamai error page) to the server request.</p>
+      <dl class="details">
+        <div><dt>Sold price range</dt><dd>—</dd></div>
+        <div><dt>Median</dt><dd>—</dd></div>
+        <div><dt>Average</dt><dd>—</dd></div>
+        <div><dt>Recent sold count</dt><dd>—</dd></div>
+      </dl>
+      <div class="source"><a href="https://www.ebay.com/sch/i.html?_nkw=9781538761571&amp;_sacat=267&amp;LH_Sold=1&amp;LH_Complete=1&amp;_ipg=60" target="_blank" rel="noopener noreferrer">View eBay sold search</a></div>
+    </article>
+    <article class="card">
+      <h2>Goodreads</h2>
+      <p class="big">3.94 <small>/ 5</small></p>
+      <p class="sub">Average star rating</p>
+      <dl class="details">
+        <div><dt>Ratings</dt><dd>85,867</dd></div>
+        <div><dt>Written reviews</dt><dd>5,505</dd></div>
+      </dl>
+      <h3>Genres</h3>
+      <ul class="genres">
+        <li>Mystery</li><li>Thriller</li><li>Fiction</li><li>Audiobook</li><li>Crime</li>
+        <li>Suspense</li><li>Mystery Thriller</li><li>Action</li><li>Detective</li><li>Book Club</li>
+      </ul>
+      <div class="source"><a href="https://www.goodreads.com/book/show/39088984-long-road-to-mercy" target="_blank" rel="noopener noreferrer">View on Goodreads</a></div>
+    </article>
+    <article class="card">
+      <h2>ThriftBooks Buyback</h2>
+      <p class="big unavailable">Sign-in required</p>
+      <p class="sub">The quote request returned HTTP 401. No offer amount was retrieved.</p>
+      <dl class="details">
+        <div><dt>Offer</dt><dd>—</dd></div>
+      </dl>
+      <div class="source"><a href="https://www.thriftbooks.com/buyback/" target="_blank" rel="noopener noreferrer">Open ThriftBooks Buyback</a></div>
+    </article>
+    <article class="card">
+      <h2>World of Books Buyback</h2>
+      <p class="big">$0.20</p>
+      <p class="sub">US offer</p>
+      <dl class="details">
+        <div><dt>Item status</dt><dd>Recycle</dd></div>
+        <div><dt>Format</dt><dd>Book</dd></div>
+      </dl>
+      <div class="source"><a href="https://sell.worldofbooks.com/en-us" target="_blank" rel="noopener noreferrer">Open World of Books US</a></div>
+    </article>
+  </section>
+</main>
+<footer>This prototype is a saved snapshot of the lookups above. Reloading the page does not refresh the data.</footer>
+</body>
+</html>
